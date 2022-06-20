@@ -42,6 +42,6 @@ ALTER TABLE `transacoes`
 COMMIT;
 "
 
-Passo 10. acesse (sem as aspas)"http://localhost/<<caminho>>/view/index.php" substituindo "<<caminho>>" pelo caminho criado dentro da pasta xampp/htdocs até a pasta view do projeto.
+Passo 10. acesse (sem as aspas)"http://localhost/{{caminho}}/view/index.php" substituindo "{{caminho}}" pelo caminho criado dentro da pasta xampp/htdocs até a pasta view do projeto.
 
 
